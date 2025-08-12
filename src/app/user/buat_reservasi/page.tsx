@@ -214,20 +214,18 @@ const RESERVATIONPAGE = () => {
   }, [date, person, session]);
 
   useEffect(() => {
-
     if (timeslot === 0) {
       // setAvailableTable([]);
       setSelectedTable(mapdata);
       return;
     }
 
-   FetchAvailableMap();
-
+    FetchAvailableMap();
   }, [timeslot]);
 
-  async function FetchAvailableMap(){
+  async function FetchAvailableMap() {
     setIsFetching(true);
-     const params = {
+    const params = {
       date: dayjs(date).format("YYYY-MM-DD"),
       total_seats: person,
       time_slot_id: timeslot,
@@ -237,7 +235,7 @@ const RESERVATIONPAGE = () => {
     const map = await GetAvailableTables(params).unwrap();
     if (map.status === "success") {
       setAvailableTable(map.data);
-    }else if(map.status === "error") {
+    } else if (map.status === "error") {
       console.log("Error fetching map:", map.message);
       setAvailableTable([]);
     }

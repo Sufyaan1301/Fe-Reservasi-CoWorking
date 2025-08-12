@@ -7,7 +7,10 @@ import Link from "next/link";
 import SideLink from "@/components/link/SideLink";
 import BreadCrumb from "@/components/BreadCrumb";
 import DangerAltButton from "@/components/button/DangerAltButton";
-import { ContentMainLinks, ContentOtherLinks } from "@/app/user/_components/content/ContentLink";
+import {
+  ContentMainLinks,
+  ContentOtherLinks,
+} from "@/app/user/_components/content/ContentLink";
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
 

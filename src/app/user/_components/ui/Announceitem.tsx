@@ -2,7 +2,7 @@ import React from "react";
 import { pengumumanUserresponse } from "@/components/json/global/pengumumanresponse";
 import AnnouncementContent from "@/components/ui/AnnouncementContent";
 
-import clsx from "clsx"
+import clsx from "clsx";
 import { AnnounceLabel } from "@/app/user/_components/label/AnnounceLabel";
 
 interface AnnouncementItemProps {
@@ -22,8 +22,8 @@ export default function AnnouncementItem({ data }: AnnouncementItemProps) {
         />
       </div>
       <div className="space-y-1.5 text-neutral-3 border-l-2 border-neutral-4 lg:border-l-0 px-3 lg:px-0 flex-1">
-        <h3 className="text-primary-1 font-semibold text-xs">{data.title}</h3>
-        <AnnouncementContent data={data}/>
+        <h3 className="text-black font-semibold text-xs">{data.title}</h3>
+        <AnnouncementContent data={data} />
         <p className="text-xs">
           Oleh <span className="font-semibold">{data.sender}</span>
         </p>
