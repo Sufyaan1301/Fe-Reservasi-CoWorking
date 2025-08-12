@@ -29,13 +29,11 @@ const TableInput = ({
     >
       <SecondaryCard className="flex gap-x-2 items-center">
         <MdOutlineTableBar
-          className="stroke-primary-1"
+          className="stroke-red-600"
           size={16}
-          color="#1e3a8a"
+          color="#DC2626"
         />
-        <p className="font-semibold text-primary-1 text-xs">
-          Ketersediaan Meja
-        </p>
+        <p className="font-semibold text-red-600 text-xs">Ketersediaan Meja</p>
       </SecondaryCard>
 
       {availabletable.length > 0 ? (

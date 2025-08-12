@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import clsx from "clsx"
+import clsx from "clsx";
 
 interface BreadcrumbProps {
   className?: string;
@@ -20,7 +20,10 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
   const segments = pathname.split("/").filter(Boolean);
 
   return (
-    <nav aria-label="Breadcrumb" className={clsx("flex items-center", className)}>
+    <nav
+      aria-label="Breadcrumb"
+      className={clsx("flex items-center", className)}
+    >
       {segments.map((seg, idx) => {
         if (idx === 0) return null;
         const href = "/" + segments.slice(0, idx + 1).join("/");
@@ -30,9 +33,9 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
 
         // class untuk semua crumb
         const baseClass = "text-sm px-1";
-        const nonClickClass = "text-neutral-500";                 // gray untuk non-klik
-        const activeClass = "text-primary-1 font-semibold";    // style segmen aktif
-        const clickClass = "text-blue-1 hover:underline";      // style parent klik
+        const nonClickClass = "text-neutral-500"; // gray untuk non-klik
+        const activeClass = "text-red-600 font-semibold"; // style segmen aktif
+        const clickClass = "text-blue-1 hover:underline"; // style parent klik
 
         // pilih element dan class
         const content = capitalize(decodeURIComponent(seg));
@@ -44,13 +47,19 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
         return (
           <React.Fragment key={href}>
             {isFirst ? (
-              <span className={clsx('text-neutral-3')}>{content}</span>
+              <span className={clsx("text-neutral-3")}>{content}</span>
             ) : (
-              <Link href={href} className={classnames} aria-current={isLast ? "page" : undefined}>
-                {content.replaceAll('_', ' ').replaceAll('-', '')}
+              <Link
+                href={href}
+                className={classnames}
+                aria-current={isLast ? "page" : undefined}
+              >
+                {content.replaceAll("_", " ").replaceAll("-", "")}
               </Link>
             )}
-            {!isLast && <span className="px-1 text-neutral-400">{separator}</span>}
+            {!isLast && (
+              <span className="px-1 text-neutral-400">{separator}</span>
+            )}
           </React.Fragment>
         );
       })}
