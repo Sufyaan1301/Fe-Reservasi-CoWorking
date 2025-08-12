@@ -18,13 +18,13 @@ export const PrimaryLeftArrow = ({ onClick }: ArrowProps) => {
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.5, delay: 0.2 }}
     >
-      <ChevronLeft className="w-5 h-5 text-[#1E3A8A] group-hover:text-blue-700 transition-colors duration-300" />
+      <ChevronLeft className="w-5 h-5 text-[#8B0000] group-hover:text-red-700 transition-colors duration-300" />
 
       {/* Glow effect */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A8A]/20 to-blue-600/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#8B0000]/20 to-red-600/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
 
       {/* Ripple effect */}
-      <div className="absolute inset-0 rounded-full border-2 border-[#1E3A8A]/20 scale-0 group-hover:scale-150 opacity-0 group-hover:opacity-100 transition-all duration-500" />
+      <div className="absolute inset-0 rounded-full border-2 border-[#8B0000]/20 scale-0 group-hover:scale-150 opacity-0 group-hover:opacity-100 transition-all duration-500" />
     </motion.button>
   );
 };
@@ -40,13 +40,13 @@ export const PrimaryRightArrow = ({ onClick }: ArrowProps) => {
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.5, delay: 0.2 }}
     >
-      <ChevronRight className="w-5 h-5 text-[#1E3A8A] group-hover:text-blue-700 transition-colors duration-300" />
+      <ChevronRight className="w-5 h-5 text-[#8B0000] group-hover:text-red-700 transition-colors duration-300" />
 
       {/* Glow effect */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A8A]/20 to-blue-600/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#8B0000]/20 to-red-600/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
 
       {/* Ripple effect */}
-      <div className="absolute inset-0 rounded-full border-2 border-[#1E3A8A]/20 scale-0 group-hover:scale-150 opacity-0 group-hover:opacity-100 transition-all duration-500" />
+      <div className="absolute inset-0 rounded-full border-2 border-[#8B0000]/20 scale-0 group-hover:scale-150 opacity-0 group-hover:opacity-100 transition-all duration-500" />
     </motion.button>
   );
 };

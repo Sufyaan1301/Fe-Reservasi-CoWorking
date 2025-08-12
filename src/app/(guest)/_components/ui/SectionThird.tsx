@@ -11,8 +11,8 @@ const SectionThird = () => {
       id="rules"
     >
       {/* Background with overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50 to-slate-100" />
-      <div className="absolute inset-0 bg-[url('/Image/bg-section_third.png')] md:bg-[url('/Image/bg-section_third.png')] bg-[url('/Image/bg-section_third_mobile.png')] bg-cover bg-no-repeat bg-center opacity-10" />
+      <div className="absolute inset-0 bg-gradient-to-br from-white via-red-50 to-slate-100" />
+      <div className="absolute inset-0 bg-[url('/Image/section_third.png')] md:bg-[url('/Image/bg-section_third.png')] bg-[url('/Image/bg-section_third_mobile.png')] bg-cover bg-no-repeat bg-center opacity-10" />
 
       <div className="relative max-w-7xl mx-auto">
         {/* Header Section */}
@@ -25,7 +25,7 @@ const SectionThird = () => {
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-2 leading-tight">
             Peraturan{" "}
-            <span className="bg-gradient-to-b from-blue-600 to-[#1E3A8A] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-b from-red-600 to-[#8B0000] bg-clip-text text-transparent">
               Kami
             </span>
           </h1>

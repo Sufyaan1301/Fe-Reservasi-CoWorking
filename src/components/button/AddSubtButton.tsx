@@ -3,7 +3,7 @@ import { BaseButtonProps } from "@/components/interface/InterfaceButton";
 
 const AddSubtButton = ({children, className, onClick}: BaseButtonProps) => {
   return(
-    <button onClick={onClick} className={"text-lg text-primary-1 border-neutral-4 my-1 px-4 cursor-pointer " + className}>
+    <button onClick={onClick} className={"text-lg text-red-600 border-gray-300 my-1 px-4 cursor-pointer " + className}>
       {children}
     </button>
   )

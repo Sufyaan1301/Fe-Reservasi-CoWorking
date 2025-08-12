@@ -13,7 +13,7 @@ const PrimaryDots = ({ onClick, active }: DotsProps) => {
       onClick={onClick}
       className={`relative mx-2 transition-all duration-300 ${
         active
-          ? "w-10 h-3 bg-gradient-to-r from-[#1E3A8A] to-blue-700 rounded-full shadow-lg"
+          ? "w-10 h-3 bg-gradient-to-r from-[#8B0000] to-red-700 rounded-full shadow-lg"
           : "w-3 h-3 bg-gray-300 rounded-full hover:bg-gray-400"
       }`}
       whileHover={{ scale: 1.3 }}
@@ -25,11 +25,11 @@ const PrimaryDots = ({ onClick, active }: DotsProps) => {
       {active && (
         <>
           <motion.div
-            className="absolute inset-0 bg-gradient-to-r from-[#1E3A8A]/30 to-blue-700/30 rounded-full blur-lg"
+            className="absolute inset-0 bg-gradient-to-r from-[#8B0000]/30 to-red-700/30 rounded-full blur-lg"
             animate={{ scale: [1, 1.2, 1] }}
             transition={{ duration: 2, repeat: Number.POSITIVE_INFINITY }}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1E3A8A] to-blue-700 rounded-full opacity-90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#8B0000] to-red-700 rounded-full opacity-90" />
           <motion.div
             className="absolute inset-0 bg-white/30 rounded-full"
             animate={{ x: [-8, 8, -8] }}

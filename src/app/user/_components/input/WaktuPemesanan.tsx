@@ -31,8 +31,8 @@ const WaktuPemesanan = ({ date, setTimeSlot, id }: waktupemesanan) => {
   return (
     <WhiteCard className="flex flex-col gap-y-3">
       <SecondaryCard className="flex gap-x-2 items-center">
-        <Clock className="stroke-primary-1" size={16} strokeWidth={2.5} />
-        <p className="font-semibold text-primary-1 text-xs">
+        <Clock className="stroke-red-600" size={16} strokeWidth={2.5} />
+        <p className="font-semibold text-red-600 text-xs">
           Waktu Pemesanan
         </p>
       </SecondaryCard>

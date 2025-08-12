@@ -2,7 +2,7 @@
 
 import type React from "react";
 import { motion } from "framer-motion";
-import clsx from "clsx"
+import clsx from "clsx";
 
 interface CardCarouselProps {
   children: React.ReactNode;
@@ -32,11 +32,11 @@ export const CardCarousel = ({ children, className }: CardCarouselProps) => {
       <div className="flex flex-col gap-4 h-full relative z-10">{children}</div>
 
       {/* Glow effect */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#1E3A8A]/5 via-purple-500/5 to-blue-600/5 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#8B0000]/5 via-rose-500/5 to-red-600/5 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
 
       {/* Floating elements */}
       <motion.div
-        className="absolute -top-2 -right-2 w-3 h-3 bg-gradient-to-br from-[#1E3A8A] to-blue-600 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+        className="absolute -top-2 -right-2 w-3 h-3 bg-gradient-to-br from-[#8B0000] to-red-600 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
         animate={{
           scale: [1, 1.2, 1],
           rotate: [0, 180, 360],
@@ -49,7 +49,7 @@ export const CardCarousel = ({ children, className }: CardCarouselProps) => {
       />
 
       {/* Bottom accent line */}
-      <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#1E3A8A]/30 to-transparent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
+      <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#8B0000]/30 to-transparent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
     </motion.div>
   );
 };

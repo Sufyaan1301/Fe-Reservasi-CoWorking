@@ -11,8 +11,8 @@ const SectionFirst = ({ className = "" }) => {
       id="beranda"
     >
       {/* Background with overlay */}
-      <div className="absolute inset-0 bg-[url('/Image/bg_landing_hero.webp')] bg-cover bg-no-repeat bg-center" />
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-900/30 via-[#1E3A8A]/20 to-blue-800/10" />
+      <div className="absolute inset-0 bg-[url('/Image/Section1.svg')] bg-cover bg-no-repeat bg-center" />
+      <div className="absolute inset-0 bg-gradient-to-br from-red-900/30 via-[#8B0000]/20 to-red-800/10" />
 
       <div
         className={`relative flex lg:flex-row flex-col-reverse lg:gap-x-12 gap-8 lg:items-center lg:justify-between justify-center max-w-7xl w-full px-4 z-10 ${className}`}
@@ -30,7 +30,7 @@ const SectionFirst = ({ className = "" }) => {
             className="inline-flex items-center px-4 py-2 bg-white/20 backdrop-blur-sm text-white rounded-full text-sm font-medium border border-white/30 shadow-lg"
           >
             <span className="mr-2">✨</span>
-            COWORKING SPACE H6
+            COWORKING SPACE
           </motion.div>
 
           <motion.h1
@@ -41,12 +41,12 @@ const SectionFirst = ({ className = "" }) => {
           >
             Ruang Belajar Privat dan Produktif,{" "}
             <span className="relative inline-block">
-              <span className="bg-gradient-to-b from-cyan-300 via-blue-200 to-indigo-200 inline-block text-transparent bg-clip-text font-extrabold">
+              <span className="bg-gradient-to-b from-red-300 via-red-200 to-rose-200 inline-block text-transparent bg-clip-text font-extrabold">
                 Hanya Sekali Klik
               </span>
               {/* Subtle glow effect */}
               <motion.div
-                className="absolute inset-0 bg-gradient-to-b from-cyan-200/20 via-blue-300/20 to-[#1E3A8A]/20 blur-lg rounded-lg"
+                className="absolute inset-0 bg-gradient-to-b from-red-200/20 via-rose-300/20 to-[#8B0000]/20 blur-lg rounded-lg"
                 animate={{
                   opacity: [0.3, 0.6, 0.3],
                 }}
@@ -65,8 +65,8 @@ const SectionFirst = ({ className = "" }) => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-white/90 font-normal text-sm md:text-base leading-relaxed max-w-xl"
           >
-            Temukan ruang belajar yang sesuai dengan kebutuhanmu. Pesan sekarang
-            dan dapatkan konfirmasi ketersediaan dalam 1 kali klik.
+            Belajar Fokus, Kerja Maksimal,Semua Bisa diRuangKreasi!
+            RuangKreasi hadir untuk mendukung kegiatan belajar dan kerja Anda.Akses mudah, tempat nyaman, dan layanan cepat.
           </motion.p>
 
           <motion.div
@@ -79,7 +79,7 @@ const SectionFirst = ({ className = "" }) => {
               <motion.button
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                className="group relative bg-gradient-to-b from-white to-gray-50 hover:from-gray-50 hover:to-white text-[#1E3A8A] font-semibold text-sm px-6 py-3 rounded-xl cursor-pointer shadow-xl hover:shadow-white/20 transition-all duration-300 border border-white/30 backdrop-blur-sm overflow-hidden md:hover:scale-105 md:hover:-translate-y-0.5"
+                className="group relative bg-gradient-to-b from-white to-gray-50 hover:from-gray-50 hover:to-white text-[#8B0000] font-semibold text-sm px-6 py-3 rounded-xl cursor-pointer shadow-xl hover:shadow-white/20 transition-all duration-300 border border-white/30 backdrop-blur-sm overflow-hidden md:hover:scale-105 md:hover:-translate-y-0.5"
               >
                 <span className="relative z-10 flex items-center gap-2">
                   Reservasi Sekarang
@@ -122,7 +122,7 @@ const SectionFirst = ({ className = "" }) => {
             >
               <Image
                 className="lg:w-[550px] w-[320px] md:w-[420px] transform md:group-hover:scale-105 transition-transform duration-700 drop-shadow-2xl"
-                src="/Image/mock_device.svg"
+                src="/Image/Device1.svg"
                 width={1120}
                 height={377}
                 alt="Mock device showing the reservation interface"

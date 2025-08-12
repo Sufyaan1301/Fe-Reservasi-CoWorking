@@ -15,7 +15,7 @@ const NeutralButton: React.FC<ButtonCustomProps> = ({
 }) => (
   <button
     type={type}
-    className={`cursor-pointer bg-white p-2 py-2.5 border-2 border-neutral-4 rounded-lg focus:border-primary-3 text-xs focus:shadow-primary-4 flex items-center gap-2 ${className}`}
+    className={`cursor-pointer bg-white p-2 py-2.5 border-2 border-gray-300 rounded-lg focus:border-red-600 focus:shadow-red-200 text-xs flex items-center gap-2 ${className}`}
     onClick={onClick}
     disabled={disabled}
   >

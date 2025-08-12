@@ -95,7 +95,7 @@ const GuestRoute = ({ className, onLinkClick }: GuestRouteProps) => {
           onClick={() => scrollToSection(item.id)}
           className={`relative px-4 py-2 rounded-lg font-medium text-sm transition-all duration-300 cursor-pointer ${
             activeSection === item.id
-              ? "text-[#1E3A8A] font-semibold"
+              ? "text-[#8B0000] font-semibold"
               : "text-gray-600 hover:text-gray-900"
           } ${className}`}
           whileHover={{ scale: 1.05 }}
@@ -108,7 +108,7 @@ const GuestRoute = ({ className, onLinkClick }: GuestRouteProps) => {
           {activeSection === item.id && (
             <motion.div
               layoutId="activeSection"
-              className="absolute inset-0 bg-gradient-to-r from-[#1E3A8A]/10 to-blue-100 rounded-lg"
+              className="absolute inset-0 bg-gradient-to-r from-[#8B0000]/10 to-red-100 rounded-lg"
               initial={false}
               transition={{ duration: 0.3, ease: "easeInOut" }}
             />

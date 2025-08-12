@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 export const SectionFifth = () => {
   return (
     <section
-      className="relative min-h-screen py-20 px-4 overflow-hidden bg-[url('/Image/bg-faq-landing.png')] bg-cover bg-no-repeat bg-center bg-fixed"
+      className="relative min-h-screen py-20 px-4 overflow-hidden bg-[url('/Image/bg_faq.svg')] bg-cover bg-no-repeat bg-center bg-fixed"
       id="faq"
     >
       {/* Dark overlay for better text readability */}
@@ -23,12 +23,12 @@ export const SectionFifth = () => {
           className="text-center mb-16"
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
-            <span className="bg-gradient-to-b from-blue-200 to-blue-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-b from-red-200 to-red-600 bg-clip-text text-transparent">
               FAQ
             </span>
           </h1>
           <p className="text-sm md:text-base text-white/90 max-w-3xl mx-auto leading-relaxed">
-            Hai Dinusian! Untuk memastikan kenyamanan bersama dalam menggunakan
+            Hai! Untuk memastikan kenyamanan bersama dalam menggunakan
             fasilitas ini, silakan simak beberapa pertanyaan yang sering
             diajukan seputar proses reservasi.
           </p>

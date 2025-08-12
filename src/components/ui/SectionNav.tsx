@@ -17,7 +17,7 @@ export default function SectionNav<T extends string | number>({
   items,
   current,
   onChange,
-  className
+  className,
 }: SectionNavProps<T>) {
   return (
     <div className={clsx("flex", className)}>
@@ -26,16 +26,14 @@ export default function SectionNav<T extends string | number>({
           <div
             className={clsx(
               "border-b-2 w-[95px] cursor-pointer py-2 px-4",
-              current === value
-                ? "border-b-primary-1"
-                : "border-b-transparent"
+              current === value ? "border-b-red-600" : "border-b-transparent"
             )}
             onClick={() => onChange(value)}
           >
             <h2
               className={clsx(
                 "text-xs font-medium",
-                current === value && "text-primary-1"
+                current === value && "text-red-600"
               )}
             >
               {label}

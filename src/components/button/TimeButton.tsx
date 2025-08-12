@@ -1,5 +1,4 @@
-
-import clsx from "clsx"
+import clsx from "clsx";
 import { BaseButtonProps } from "@/components/interface/InterfaceButton";
 
 const TimeButton = ({ children, className, onClick, isActive, disabled }: BaseButtonProps) => {
@@ -10,9 +9,9 @@ const TimeButton = ({ children, className, onClick, isActive, disabled }: BaseBu
       className={clsx(
         "p-1.5 rounded-md border-2",
         {
-          "cursor-not-allowed text-neutral-4": disabled,
-          "hover:border-primary-1 cursor-pointer": !disabled,
-          "bg-primary-1 text-white": isActive,
+          "cursor-not-allowed text-gray-400": disabled,
+          "hover:border-red-600 cursor-pointer": !disabled,
+          "bg-red-600 text-white": isActive,
           "border-white": !isActive,
         },
         className

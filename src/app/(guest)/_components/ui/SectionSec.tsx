@@ -7,7 +7,7 @@ import Image from "next/image";
 const SectionSec = () => {
   return (
     <section
-      className="relative py-20 px-4 overflow-hidden bg-gradient-to-br from-gray-50 via-white to-blue-50"
+      className="relative py-20 px-4 overflow-hidden bg-gradient-to-br from-gray-50 via-white to-red-50"
       id="facilities"
     >
       <div className="relative max-w-7xl mx-auto">
@@ -21,7 +21,7 @@ const SectionSec = () => {
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-2 leading-tight">
             Fasilitas{" "}
-            <span className="bg-gradient-to-b from-blue-600 to-[#1E3A8A] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-b from-red-600 to-[#8B0000] bg-clip-text text-transparent">
               Kami
             </span>
           </h1>
@@ -42,7 +42,7 @@ const SectionSec = () => {
             className="relative order-2 lg:order-1 mb-12 lg:mb-0"
           >
             <div className="relative group">
-              <div className="relative overflow-hidden rounded-3xl shadow-xl bg-gradient-to-br from-white to-blue-100 p-2">
+              <div className="relative overflow-hidden rounded-3xl shadow-xl bg-gradient-to-br from-white to-red-100 p-2">
                 <div className="relative overflow-hidden rounded-2xl">
                   <Image
                     className="w-full h-auto transform md:group-hover:scale-105 transition-transform duration-700"

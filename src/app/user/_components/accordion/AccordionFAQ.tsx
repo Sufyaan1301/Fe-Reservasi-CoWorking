@@ -67,7 +67,7 @@ export function AccordionFaq({
           <div
             className={clsx(
               "transition-all duration-200 ease-in-out rounded-lg lg:p-4 p-2",
-              expandedItems.includes(item.id) && "bg-primary-3/10 "
+              expandedItems.includes(item.id) && "bg-red-300/10"
             )}
           >
             <button
@@ -85,13 +85,11 @@ export function AccordionFaq({
               <Plus
                 className={clsx(
                   "transition-all duration-200 rounded-full p-1 lg:size-8 size-7",
-                  expandedItems.includes(item.id) && "transform rotate-45 bg-primary-1 stroke-white",
+                  expandedItems.includes(item.id) &&
+                    "transform rotate-45 bg-red-600 stroke-white",
                   iconClassName
                 )}
-                // size={32}
               />
-
-              {/* <Plus className=""/> */}
             </button>
             <div
               className={clsx(
@@ -100,7 +98,14 @@ export function AccordionFaq({
               )}
               style={{ transitionDuration: `${animationDuration}ms` }}
             >
-              <div className={clsx("lg:mt-2.5 mt-1.5 text-justify", contentClassName)}>{item.content}</div>
+              <div
+                className={clsx(
+                  "lg:mt-2.5 mt-1.5 text-justify",
+                  contentClassName
+                )}
+              >
+                {item.content}
+              </div>
             </div>
           </div>
         </div>

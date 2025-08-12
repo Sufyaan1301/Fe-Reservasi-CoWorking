@@ -1,6 +1,7 @@
 "use client";
 
 import type React from "react";
+
 import { ChevronDown } from "lucide-react";
 import clsx from "clsx";
 import { riwayatresponse } from "@/components/json/global/riwayatresponse"; // Pastikan path ini benar
@@ -51,14 +52,14 @@ export function AccordionHistoryItem({
       >
         <ChevronDown
           className={clsx(
-            "h-5 w-5 transition-transform duration-200 stroke-primary-1 bg-primary-3/10 rounded-full p-1",
+            "h-5 w-5 transition-transform duration-200 stroke-red-600 bg-red-300/10 rounded-full p-1",
             isExpanded && "transform rotate-180",
             iconClassName
           )}
         />
         <div className="grid grid-cols-2 text-left w-full">
           <p className="col-span-1">Tanggal: </p>
-          <p className="col-span-1 text-primary-1">
+          <p className="col-span-1 text-red-600">
             {dayjs(item.date, "DD MMM YYYY").format("dddd, DD MMMM YYYY")}
           </p>
         </div>
@@ -78,12 +79,12 @@ export function AccordionHistoryItem({
         >
           <div className="grid grid-cols-2 w-full">
             <p className="col-span-1">Jumlah orang:</p>
-            <p className="col-span-1 text-primary-1">{item.total_person}</p>
+            <p className="col-span-1 text-red-600">{item.total_person}</p>
           </div>
 
           <div className="grid grid-cols-2">
             <p className="col-span-1">ID Reservasi:</p>
-            <p className="col-span-1 text-primary-1">{item.ticket_code}</p>
+            <p className="col-span-1 text-red-600">{item.ticket_code}</p>
           </div>
 
           <div className="grid grid-cols-2">

@@ -15,7 +15,7 @@ import SecondaryButton from "@/components/button/SecondaryButton";
 import { Eye, EyeOff } from "lucide-react";
 import type { profileresponse } from "@/components/json/global/profileresponse";
 import ProfileCardSkeleton from "@/components/skeleton/ProfileCard";
-import clsx from "clsx"
+import clsx from "clsx";
 
 export default function ProfilePage() {
   const success = useRef<HTMLDialogElement>(null);
@@ -125,7 +125,7 @@ export default function ProfilePage() {
               {/* Profile Info */}
               <div className="space-y-2 sm:space-y-3 lg:space-y-4 flex-1 min-w-0 flex flex-col justify-center">
                 <div className="space-y-1">
-                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-primary-1 uppercase font-medium">
+                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-red-600 uppercase font-medium">
                     STATUS
                   </h2>
                   <p className="text-xs sm:text-sm lg:text-base font-medium uppercase">
@@ -134,7 +134,7 @@ export default function ProfilePage() {
                 </div>
 
                 <div className="space-y-1">
-                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-primary-1 uppercase font-medium">
+                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-red-600 uppercase font-medium">
                     NAMA LENGKAP
                   </h2>
                   <p className="text-xs sm:text-sm lg:text-base font-medium break-words">
@@ -144,7 +144,7 @@ export default function ProfilePage() {
 
                 {session?.user.status == "Mahasiswa" && (
                   <div className="space-y-1">
-                    <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-primary-1 uppercase font-medium">
+                    <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-red-600 uppercase font-medium">
                       NOMOR INDUK MAHASISWA
                     </h2>
                     <p className="text-xs sm:text-sm lg:text-base font-medium break-words">
@@ -154,7 +154,7 @@ export default function ProfilePage() {
                 )}
 
                 <div className="space-y-1">
-                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-primary-1 uppercase font-medium">
+                  <h2 className="text-[10px] sm:text-[12px] lg:text-sm text-red-600 uppercase font-medium">
                     EMAIL
                   </h2>
                   <p className="text-xs sm:text-sm lg:text-base font-medium break-words">
@@ -168,7 +168,7 @@ export default function ProfilePage() {
             <div className="hidden lg:flex lg:items-start lg:justify-end">
               <PrimaryButton
                 onClick={handleOpenModal}
-                className="bg-blue-900 hover:bg-blue-800 px-6 py-2 whitespace-nowrap"
+                className="bg-red-600 hover:bg-red-700 px-6 py-2 whitespace-nowrap"
               >
                 Ubah Kata Sandi
               </PrimaryButton>
@@ -180,7 +180,7 @@ export default function ProfilePage() {
         <div className="block lg:hidden mt-2">
           <PrimaryButton
             onClick={handleOpenModal}
-            className="w-full bg-blue-900 hover:bg-blue-800 py-3 text-sm font-medium"
+            className="w-full bg-red-600 hover:bg-red-700 py-3 text-sm font-medium"
           >
             Ubah kata sandi
           </PrimaryButton>
@@ -189,7 +189,7 @@ export default function ProfilePage() {
         {/* Modal dialogs */}
         <dialog className="modal" ref={formmmodal}>
           <div className="modal-box max-w-[450px] bg-white rounded-xl p-10 space-y-2">
-            <h2 className="text-lg font-semibold border-b-2 border-neutral-4 pb-2 text-center">
+            <h2 className="text-lg font-semibold border-b-2 border-gray-300 pb-2 text-center">
               Ubah Kata Sandi
             </h2>
             <div className="space-y-4">
@@ -201,7 +201,7 @@ export default function ProfilePage() {
                 <div className="space-y-3 relative">
                   <label
                     htmlFor="password_old"
-                    className="block text-primary-1 text-[12px] mb-1"
+                    className="block text-red-600 text-[12px] mb-1"
                   >
                     KATA SANDI
                   </label>
@@ -209,12 +209,12 @@ export default function ProfilePage() {
                     name="old_password"
                     type={showOldPassword ? "text" : "password"}
                     placeholder="Masukkan kata sandi lama"
-                    className="w-full pr-10 text-sm border-primary-1 focus:border-primary-1"
+                    className="w-full pr-10 text-sm border-red-600 focus:border-red-600"
                   />
                   <button
                     type="button"
                     onClick={() => setShowOldPassword(!showOldPassword)}
-                    className="absolute right-3 top-8 text-primary-1 cursor-pointer"
+                    className="absolute right-3 top-8 text-red-600 cursor-pointer"
                   >
                     {showOldPassword ? <Eye /> : <EyeOff />}
                   </button>
@@ -223,7 +223,7 @@ export default function ProfilePage() {
                 <div className="space-y-3 relative">
                   <label
                     htmlFor="password_new"
-                    className="block text-primary-1 text-[12px] mb-1"
+                    className="block text-red-600 text-[12px] mb-1"
                   >
                     KATA SANDI BARU
                   </label>
@@ -231,12 +231,12 @@ export default function ProfilePage() {
                     name="new_password"
                     type={showNewPassword ? "text" : "password"}
                     placeholder="Masukkan kata sandi baru"
-                    className="w-full pr-10 text-sm"
+                    className="w-full pr-10 text-sm border-red-600 focus:border-red-600"
                   />
                   <button
                     type="button"
                     onClick={() => setShowNewPassword(!showNewPassword)}
-                    className="absolute right-3 top-8 text-neutral-500 cursor-pointer"
+                    className="absolute right-3 top-8 text-gray-500 cursor-pointer"
                   >
                     {showNewPassword ? <Eye /> : <EyeOff />}
                   </button>
@@ -245,7 +245,7 @@ export default function ProfilePage() {
                 <div className="space-y-3 relative">
                   <label
                     htmlFor="password_confirm"
-                    className="block text-primary-1 text-[12px] mb-1"
+                    className="block text-red-600 text-[12px] mb-1"
                   >
                     KONFIRMASI KATA SANDI BARU
                   </label>
@@ -253,12 +253,12 @@ export default function ProfilePage() {
                     name="new_password_confirmation"
                     type={showConfirmPassword ? "text" : "password"}
                     placeholder="Ulang kata sandi baru"
-                    className="w-full pr-10 text-sm"
+                    className="w-full pr-10 text-sm border-red-600 focus:border-red-600"
                   />
                   <button
                     type="button"
                     onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-                    className="absolute right-3 top-8 text-neutral-500 cursor-pointer"
+                    className="absolute right-3 top-8 text-gray-500 cursor-pointer"
                   >
                     {showConfirmPassword ? <Eye /> : <EyeOff />}
                   </button>
@@ -268,13 +268,13 @@ export default function ProfilePage() {
                   <SecondaryButton
                     type="button"
                     onClick={() => formmmodal.current?.close()}
-                    className="px-4"
+                    className="px-4 border-red-600 text-red-600 hover:bg-red-50"
                   >
                     Kembali
                   </SecondaryButton>
                   <PrimaryButton
                     type="submit"
-                    className="px-4 w-[130px]"
+                    className="px-4 w-[130px] bg-red-600 hover:bg-red-700"
                     isLoading={isloading}
                   >
                     Ubah Sandi

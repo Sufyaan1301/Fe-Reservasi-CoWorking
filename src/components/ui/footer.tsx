@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <footer className="relative w-full overflow-hidden">
       {/* Background with gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-900 via-[#1E3A8A] to-slate-900" />
+      <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-[#8B0000] to-slate-900" />
 
       <div className="relative px-4 lg:px-8 py-12">
         <div className="max-w-7xl mx-auto">
@@ -26,16 +26,16 @@ const Footer = () => {
                 <BengkodLogo />
               </div>
               <div className="space-y-2">
-                <h3 className="text-lg font-bold bg-gradient-to-b from-blue-200 to-blue-400 bg-clip-text text-transparent">
-                  Sistem Reservasi Bengkel Koding
+                <h3 className="text-lg font-bold bg-gradient-to-b from-red-200 to-red-400 bg-clip-text text-transparent">
+                  Sistem Reservasi Co-Working Space Kota Semarang
                 </h3>
                 <p className="text-sm text-gray-300 leading-relaxed">
                   Platform reservasi tempat belajar yang memudahkan Anda untuk
-                  memesan meja dan ruang belajar di Bengkel Koding dengan mudah
+                  memesan meja dan ruang belajar di Co-Working Space Kota Semarang dengan mudah
                   dan efisien.
                 </p>
               </div>
-              <div className="inline-flex items-center px-3 py-1 bg-[#1E3A8A]/20 text-blue-300 rounded-full text-xs font-medium border border-[#1E3A8A]/30">
+              <div className="inline-flex items-center px-3 py-1 bg-[#8B0000]/20 text-red-300 rounded-full text-xs font-medium border border-[#8B0000]/30">
                 📍 Semarang, Jawa Tengah
               </div>
             </motion.div>
@@ -133,8 +133,7 @@ const Footer = () => {
               <div className="space-y-3">
                 <div className="text-sm text-gray-300">
                   <p className="font-medium text-white mb-1">Alamat:</p>
-                  <p>Gedung H Lt.6, UDINUS</p>
-                  <p>Jl. Imam Bonjol No.207</p>
+                  <p>Kota Semarang</p>
                   <p>Semarang Tengah 50131</p>
                 </div>
               </div>
@@ -204,9 +203,9 @@ const Footer = () => {
             className="flex flex-col md:flex-row justify-between items-center gap-4"
           >
             <div className="flex items-center gap-3">
-              <div className="w-2 h-2 bg-gradient-to-b from-blue-400 to-[#1E3A8A] rounded-full animate-pulse"></div>
+              <div className="w-2 h-2 bg-gradient-to-b from-red-400 to-[#8B0000] rounded-full animate-pulse"></div>
               <p className="text-sm text-gray-400">
-                © 2024 Bengkel Koding. All rights reserved.
+                © 2024 Co-Working Space Kota Semarang. All rights reserved.
               </p>
             </div>
             <div className="flex items-center gap-6">
@@ -215,7 +214,7 @@ const Footer = () => {
                 href="/terms"
               >
                 Syarat & Ketentuan
-                <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-b from-blue-400 to-[#1E3A8A] md:group-hover:w-full transition-all duration-300"></div>
+                <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-b from-red-400 to-[#8B0000] md:group-hover:w-full transition-all duration-300"></div>
               </Link>
               <div className="w-1 h-1 bg-gray-600 rounded-full"></div>
               <Link
@@ -223,7 +222,7 @@ const Footer = () => {
                 href="/privacy"
               >
                 Kebijakan Privasi
-                <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-b from-blue-400 to-[#1E3A8A] md:group-hover:w-full transition-all duration-300"></div>
+                <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-b from-red-400 to-[#8B0000] md:group-hover:w-full transition-all duration-300"></div>
               </Link>
             </div>
           </motion.div>
@@ -231,7 +230,7 @@ const Footer = () => {
       </div>
 
       {/* Bottom glow effect */}
-      <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-[#1E3A8A]/50 to-transparent"></div>
+      <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-[#8B0000]/50 to-transparent"></div>
     </footer>
   );
 };

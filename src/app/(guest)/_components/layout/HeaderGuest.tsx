@@ -113,7 +113,7 @@ const HeaderGuest = ({ className }: Props) => {
                   >
                     <PrimaryButton
                       isLoading={false}
-                      className="bg-gradient-to-b from-blue-800 to-[#1E3A8A] hover:from-[#1E3A8A] hover:to-blue-800 hover:shadow-xl text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300 text-sm border border-transparent hover:border-blue-700"
+                      className="bg-gradient-to-b from-red-800 to-[#8B0000] hover:from-[#8B0000] hover:to-red-800 hover:shadow-xl text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300 text-sm border border-transparent hover:border-red-700"
                     >
                       Dashboard
                     </PrimaryButton>
@@ -129,7 +129,7 @@ const HeaderGuest = ({ className }: Props) => {
                   >
                     <PrimaryButton
                       isLoading={false}
-                      className="bg-gradient-to-b from-blue-800 to-[#1E3A8A] hover:from-[#1E3A8A] hover:to-blue-800 hover:shadow-xl text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300 text-sm border border-transparent hover:border-blue-700"
+                      className="bg-gradient-to-b from-red-800 to-[#8B0000] hover:from-[#8B0000] hover:to-red-800 hover:shadow-xl text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300 text-sm border border-transparent hover:border-red-700"
                     >
                       Masuk
                     </PrimaryButton>
@@ -153,7 +153,7 @@ const HeaderGuest = ({ className }: Props) => {
                     exit={{ rotate: 90, opacity: 0 }}
                     transition={{ duration: 0.2 }}
                   >
-                    <X className="w-5 h-5 text-[#1E3A8A]" />
+                    <X className="w-5 h-5 text-[#8B0000]" />
                   </motion.div>
                 ) : (
                   <motion.div
@@ -163,7 +163,7 @@ const HeaderGuest = ({ className }: Props) => {
                     exit={{ rotate: -90, opacity: 0 }}
                     transition={{ duration: 0.2 }}
                   >
-                    <Menu className="w-5 h-5 text-[#1E3A8A]" />
+                    <Menu className="w-5 h-5 text-[#8B0000]" />
                   </motion.div>
                 )}
               </AnimatePresence>
@@ -207,7 +207,7 @@ const HeaderGuest = ({ className }: Props) => {
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="p-2 rounded-xl bg-gray-100 hover:bg-gray-200 transition-colors duration-200"
                 >
-                  <X className="w-5 h-5 text-[#1E3A8A]" />
+                  <X className="w-5 h-5 text-[#8B0000]" />
                 </motion.button>
               </div>
 
@@ -227,35 +227,35 @@ const HeaderGuest = ({ className }: Props) => {
                     <a
                       href="#beranda"
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 px-4 rounded-xl hover:bg-[#1E3A8A]/10 transition-colors duration-200 text-base font-medium"
+                      className="block py-3 px-4 rounded-xl hover:bg-[#8B0000]/10 transition-colors duration-200 text-base font-medium"
                     >
                       Beranda
                     </a>
                     <a
                       href="#facilities"
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 px-4 rounded-xl hover:bg-[#1E3A8A]/10 transition-colors duration-200 text-base font-medium"
+                      className="block py-3 px-4 rounded-xl hover:bg-[#8B0000]/10 transition-colors duration-200 text-base font-medium"
                     >
                       Fasilitas
                     </a>
                     <a
                       href="#rules"
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 px-4 rounded-xl hover:bg-[#1E3A8A]/10 transition-colors duration-200 text-base font-medium"
+                      className="block py-3 px-4 rounded-xl hover:bg-[#8B0000]/10 transition-colors duration-200 text-base font-medium"
                     >
                       Peraturan
                     </a>
                     <a
                       href="#tutorial"
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 px-4 rounded-xl hover:bg-[#1E3A8A]/10 transition-colors duration-200 text-base font-medium"
+                      className="block py-3 px-4 rounded-xl hover:bg-[#8B0000]/10 transition-colors duration-200 text-base font-medium"
                     >
                       Tutorial
                     </a>
                     <a
                       href="#faq"
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-3 px-4 rounded-xl hover:bg-[#1E3A8A]/10 transition-colors duration-200 text-base font-medium"
+                      className="block py-3 px-4 rounded-xl hover:bg-[#8B0000]/10 transition-colors duration-200 text-base font-medium"
                     >
                       FAQ
                     </a>
@@ -280,7 +280,7 @@ const HeaderGuest = ({ className }: Props) => {
                       <motion.button
                         whileTap={{ scale: 0.98 }}
                         onClick={handleDashboardClick}
-                        className="w-full bg-gradient-to-b from-blue-800 to-[#1E3A8A] hover:from-[#1E3A8A] hover:to-blue-800 text-white text-center py-4 rounded-xl font-semibold shadow-lg text-base transition-all duration-300 border border-[#1E3A8A] hover:border-blue-700 hover:shadow-xl"
+                        className="w-full bg-gradient-to-b from-red-800 to-[#8B0000] hover:from-[#8B0000] hover:to-red-800 text-white text-center py-4 rounded-xl font-semibold shadow-lg text-base transition-all duration-300 border border-[#8B0000] hover:border-red-700 hover:shadow-xl"
                       >
                         <div className="flex items-center justify-center gap-2">
                           Dashboard
@@ -292,7 +292,7 @@ const HeaderGuest = ({ className }: Props) => {
                       <motion.button
                         whileTap={{ scale: 0.98 }}
                         onClick={handleLoginClick}
-                        className="w-full bg-gradient-to-b from-blue-800 to-[#1E3A8A] hover:from-[#1E3A8A] hover:to-blue-800 text-white text-center py-4 rounded-xl font-semibold shadow-lg text-base transition-all duration-300 border border-[#1E3A8A] hover:border-blue-700 hover:shadow-xl"
+                        className="w-full bg-gradient-to-b from-red-800 to-[#8B0000] hover:from-[#8B0000] hover:to-red-800 text-white text-center py-4 rounded-xl font-semibold shadow-lg text-base transition-all duration-300 border border-[#8B0000] hover:border-red-700 hover:shadow-xl"
                       >
                         <div className="flex items-center justify-center gap-2">
                           Masuk

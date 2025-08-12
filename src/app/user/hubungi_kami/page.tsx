@@ -117,11 +117,11 @@ export default function HubungiKamiPage() {
 
   return (
     <div className="flex items-start justify-center p-4 md:p-6 lg:p-8">
-      <Card className="w-full max-w-[550px] shadow-sm border-2 border-neutral-4 rounded-xl">
+      <Card className="w-full max-w-[550px] shadow-sm border-2 border-gray-300 rounded-xl">
         <CardContent className="p-0">
           <div className="px-8 pt-6 mb-4 text-center">
             <h1 className="text-[20px] font-semibold">Formulir Pengaduan</h1>
-            <div className="w-full mx-auto mt-2 border-t-2 max-w"></div>
+            <div className="w-full mx-auto mt-2 border-t-2 border-gray-300 max-w"></div>
           </div>
           <form
             action=""
@@ -150,7 +150,7 @@ export default function HubungiKamiPage() {
                       type="button"
                       id="category"
                       onClick={() => setOpenDropdown((prev) => !prev)}
-                      className="flex items-center w-full p-4 py-3 duration-200 ease-in-out border-2 rounded-lg border-neutral-4 focus:ring-2 focus:border-primary-2/50 focus:outline-none focus:ring-primary-2/50 cursor-pointer"
+                      className="flex items-center w-full p-4 py-3 duration-200 ease-in-out border-2 rounded-lg border-gray-300 focus:ring-2 focus:border-red-600 focus:outline-none focus:ring-red-200 cursor-pointer"
                     >
                       <p className="mr-auto text-sm text-left">
                         {category || "Pilih Kategori"}
@@ -183,7 +183,7 @@ export default function HubungiKamiPage() {
                     id="deskripsi"
                     name="description"
                     placeholder="Masukkan deskripsi masalah Anda di sini!"
-                    className="w-full min-h-[120px] border-2 border-neutral-4 rounded-lg focus:ring-2 focus:border-primary-2/50 focus:outline-none focus:ring-primary-2/50 duration-200 ease-in-out text-sm p-4 py-3 resize-none"
+                    className="w-full min-h-[120px] border-2 border-gray-300 rounded-lg focus:ring-2 focus:border-red-600 focus:outline-none focus:ring-red-200 duration-200 ease-in-out text-sm p-4 py-3 resize-none"
                     rows={5}
                   />
                 </div>
@@ -192,7 +192,7 @@ export default function HubungiKamiPage() {
                 <PrimaryButton
                   type="submit"
                   isLoading={isloading}
-                  className="w-[190px]"
+                  className="w-[190px] bg-red-600 hover:bg-red-700"
                 >
                   Laporkan Masalah
                 </PrimaryButton>

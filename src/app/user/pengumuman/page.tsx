@@ -6,7 +6,7 @@ import { useGetLatestAnnouncementQuery } from "@/services/user/AnnouncementUserS
 import { Funnel, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import FilterButton from "@/components/button/FilterButton";
-import clsx from "clsx"
+import clsx from "clsx";
 import PaginationControls from "@/components/ui/PaginationControls";
 import { PerPageSelect } from "@/components/ui/PerPage";
 import SecondaryButton from "@/components/button/SecondaryButton";
@@ -19,7 +19,6 @@ const PENGUMUMANPAGE = () => {
     type: keyfilter,
     paginate: paginate,
   });
-  // const { data: filterdata, refetch } = useGetAnnounceFilterQuery({ type: keyfilter })
   const [pengumuman, setPengumuman] = useState<pengumumanUserresponse[]>([]);
   const [animate, SetAnimate] = useState<boolean>(true);
   const [page, setPage] = useState<number>(1);
@@ -68,19 +67,18 @@ const PENGUMUMANPAGE = () => {
           {keyfilter.length > 1 && (
             <SecondaryButton
               onClick={() => setKeyFilter("")}
-              className="flex gap-x-2 lg:text-base text-sm items-center font-medium"
+              className="flex gap-x-2 lg:text-base text-sm items-center font-medium border-red-600 text-red-600 hover:bg-red-50"
             >
               {keyfilter}
-              <X size={16} />
+              <X size={16} className="stroke-red-600" />
             </SecondaryButton>
           )}
           {keyfilter.length < 1 && (
             <div className="dropdown dropdown-end ml-auto">
               <div tabIndex={0}>
-                <PrimaryButton className="ml-auto flex gap-x-1.5 lg:text-base text-sm font-medium items-center px-3.5">
+                <PrimaryButton className="ml-auto flex gap-x-1.5 lg:text-base text-sm font-medium items-center px-3.5 bg-red-600 hover:bg-red-700">
                   <Funnel size={18} className="stroke-white lg:block hidden" />
                   <Funnel size={12} className="stroke-white lg:hidden" />
-                  {/* {keyfilter ? keyfilter : 'Filter'} */}
                   Filter
                 </PrimaryButton>
               </div>
@@ -88,7 +86,7 @@ const PENGUMUMANPAGE = () => {
               <div
                 tabIndex={0}
                 ref={dropdownref}
-                className="dropdown-content mt-2 bg-white rounded-sm z-1 p-2 w-[150px] shadow-md border-neutral-4 border-[1px]"
+                className="dropdown-content mt-2 bg-white rounded-sm z-1 p-2 w-[150px] shadow-md border-gray-300 border-[1px]"
               >
                 <div className="space-y-1 flex flex-col items-start">
                   <FilterButton
@@ -111,18 +109,17 @@ const PENGUMUMANPAGE = () => {
         <div className="space-y-4 max-w-full">
           {animate ? (
             <div className="w-full h-[310px] flex justify-center items-center">
-              <span className="loading loading-dots loading-lg"></span>
+              <span className="loading loading-dots loading-lg text-red-600"></span>
             </div>
           ) : pengumuman.length > 0 ? (
             pengumuman.map((data, index) => (
               <AnnouncementItem key={index} data={data} />
             ))
           ) : (
-            <p className="italic text-primary-1 flex justify-center items-center h-full lg:text-sm text-xs">
+            <p className="italic text-red-600 flex justify-center items-center h-full lg:text-sm text-xs">
               Tidak ada pengumuman disini!
             </p>
           )}
-          {/* <p className="italic text-primary-1 flex justify-center items-center h-full lg:text-sm text-xs">Tidak ada pengumuman disini!</p> */}
         </div>
 
         <div className="flex items-center mt-auto">

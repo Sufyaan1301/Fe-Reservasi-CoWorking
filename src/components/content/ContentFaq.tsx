@@ -1,8 +1,10 @@
+"use client";
+
 export const ContentFaq = [
   {
     id: "faq-1",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Apakah saya bisa membatalkan atau mengubah jadwal reservasi
           (reschedule)?
@@ -36,7 +38,7 @@ export const ContentFaq = [
   {
     id: "faq-2",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Apa yang terjadi jika saya tidak hadir atau terlambat saat jadwal
           reservasi? Apakah akun saya bisa diblokir?
@@ -69,7 +71,7 @@ export const ContentFaq = [
   {
     id: "faq-3",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Bagaimana sistem pemesanan berdasarkan tipe meja dan jumlah anggota?
         </h1>
@@ -96,9 +98,9 @@ export const ContentFaq = [
             <ol className="list-disc lg:pl-4 pl-2">
               <li>
                 Umumnya, satu meja kelompok dapat diisi oleh{" "}
-                <span className="font-semibold">beberapa kelompok</span> berbeda
-                selama jumlah kursi masih tersedia dan sesuai dengan jumlah
-                anggota masing-masing kelompok.
+                <span className="font-semibold">beberapa kelompok</span>{" "}
+                berbeda selama jumlah kursi masih tersedia dan sesuai dengan
+                jumlah anggota masing-masing kelompok.
               </li>
               <li>
                 Namun, terdapat beberapa meja khusus yang{" "}
@@ -140,7 +142,7 @@ export const ContentFaq = [
   {
     id: "faq-4",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Apa yang harus saya lakukan jika ingin memesan untuk banyak orang
           (lebih dari 6 orang)?
@@ -172,7 +174,7 @@ export const ContentFaq = [
   {
     id: "faq-5",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Apakah saya bisa memperpanjang waktu penggunaan meja saat sedang
           melakukan reservasi?
@@ -216,7 +218,7 @@ export const ContentFaq = [
   {
     id: "faq-6",
     title: (
-      <div className="font-bold lg:text-sm text-xs text-primary-1 flex items-center w-full">
+      <div className="font-bold lg:text-sm text-xs text-red-600 flex items-center w-full">
         <h1>
           Apakah saya hanya bisa melakukan reservasi untuk minggu ini saja?
           Mengapa tidak bisa reservasi untuk akhir pekan atau hari libur?

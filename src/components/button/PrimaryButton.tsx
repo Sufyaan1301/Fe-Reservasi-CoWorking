@@ -12,8 +12,8 @@ const PrimaryButton = ({
     <button
       className={"p-2 min-w-[40px] font-medium " +
         (disabled || isLoading
-          ? "bg-primary-3/50 text-white cursor-not-allowed "
-          : "bg-primary-1 hover:bg-primary-2 ease-in duration-200 text-gray-100 cursor-pointer  ") +
+          ? "bg-red-300/50 text-white cursor-not-allowed "
+          : "bg-red-600 hover:bg-red-700 ease-in duration-200 text-white cursor-pointer  ") +
         "rounded-lg " +
         className
       }
@@ -23,7 +23,6 @@ const PrimaryButton = ({
       {isLoading ? (
         <div className="w-full flex justify-center items-center">
           <span className="loading loading-spinner loading-sm"></span>
-          {/* <span className="invisible absolute">{children}</span> */}
           <p className="invisible absolute">{children}</p>
         </div>
       ) : (

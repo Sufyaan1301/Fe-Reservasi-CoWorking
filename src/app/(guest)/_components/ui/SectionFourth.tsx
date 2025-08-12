@@ -15,7 +15,7 @@ const SectionFourth = () => {
       id="tutorial"
     >
       {/* Background with overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-100 via-blue-50 to-white" />
+      <div className="absolute inset-0 bg-gradient-to-br from-red-100 via-red-50 to-white" />
 
       <div className="relative max-w-7xl mx-auto">
         {/* Header Section */}
@@ -28,7 +28,7 @@ const SectionFourth = () => {
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-2 leading-tight">
             Tutorial{" "}
-            <span className="bg-gradient-to-b from-blue-600 to-[#1E3A8A] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-b from-red-600 to-[#8B0000] bg-clip-text text-transparent">
               Reservasi
             </span>
           </h1>
@@ -51,7 +51,7 @@ const SectionFourth = () => {
               <motion.button
                 className={`relative px-8 py-3 rounded-lg font-semibold text-sm transition-all duration-300 ${
                   route === 0
-                    ? "bg-gradient-to-b from-blue-600 to-[#1E3A8A] text-white shadow-lg"
+                    ? "bg-gradient-to-b from-red-600 to-[#8B0000] text-white shadow-lg"
                     : "text-gray-600 md:hover:text-gray-800 md:hover:bg-white/50"
                 }`}
                 onClick={() => setRoute(0)}
@@ -77,7 +77,7 @@ const SectionFourth = () => {
                 {route === 0 && (
                   <motion.div
                     layoutId="activeTab"
-                    className="absolute inset-0 bg-gradient-to-b from-blue-600/20 to-[#1E3A8A]/20 rounded-lg blur-lg"
+                    className="absolute inset-0 bg-gradient-to-b from-red-600/20 to-[#8B0000]/20 rounded-lg blur-lg"
                     initial={false}
                     transition={{ duration: 0.3 }}
                   />
@@ -87,7 +87,7 @@ const SectionFourth = () => {
               <motion.button
                 className={`relative px-8 py-3 rounded-lg font-semibold text-sm transition-all duration-300 ${
                   route === 1
-                    ? "bg-gradient-to-b from-blue-600 to-[#1E3A8A] text-white shadow-lg"
+                    ? "bg-gradient-to-b from-red-600 to-[#8B0000] text-white shadow-lg"
                     : "text-gray-600 md:hover:text-gray-800 md:hover:bg-white/50"
                 }`}
                 onClick={() => setRoute(1)}
@@ -113,7 +113,7 @@ const SectionFourth = () => {
                 {route === 1 && (
                   <motion.div
                     layoutId="activeTab"
-                    className="absolute inset-0 bg-gradient-to-b from-blue-600/20 to-[#1E3A8A]/20 rounded-lg blur-lg"
+                    className="absolute inset-0 bg-gradient-to-b from-red-600/20 to-[#8B0000]/20 rounded-lg blur-lg"
                     initial={false}
                     transition={{ duration: 0.3 }}
                   />
@@ -155,7 +155,7 @@ const SectionFourth = () => {
         >
           <Link href="/user/buat_reservasi">
             <motion.div
-              className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-b from-blue-600 to-[#1E3A8A] text-white rounded-full font-medium md:hover:shadow-lg md:hover:scale-105 transition-all duration-300 cursor-pointer text-sm shadow-xl backdrop-blur-sm"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-b from-red-600 to-[#8B0000] text-white rounded-full font-medium md:hover:shadow-lg md:hover:scale-105 transition-all duration-300 cursor-pointer text-sm shadow-xl backdrop-blur-sm"
               whileTap={{ scale: 0.98 }}
             >
               <span>Mulai Reservasi Sekarang</span>

@@ -52,8 +52,8 @@ const InputNumbAndDate = ({
     <WhiteCard className="flex flex-col gap-y-3">
       {/* Input Number person */}
       <SecondaryCard className="flex gap-x-2">
-        <Users className="stroke-primary-1" size={16} strokeWidth={2.5} />
-        <p className="font-semibold text-primary-1 text-xs">Jumlah Orang</p>
+        <Users className="stroke-red-600" size={16} strokeWidth={2.5} />
+        <p className="font-semibold text-red-600 text-xs">Jumlah Orang</p>
       </SecondaryCard>
 
       <div className="border-2 border-neutral-4 rounded-md flex">
@@ -70,11 +70,11 @@ const InputNumbAndDate = ({
       <hr className="text-neutral-4" />
       <SecondaryCard className="flex gap-x-2 items-center">
         <CalendarDays
-          className="stroke-primary-1"
+          className="stroke-red-600"
           size={16}
           strokeWidth={2.5}
         />
-        <p className="font-semibold text-primary-1 text-xs">
+        <p className="font-semibold text-red-600 text-xs">
           Tanggal Reservasi
         </p>
       </SecondaryCard>

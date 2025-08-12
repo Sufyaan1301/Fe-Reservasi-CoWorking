@@ -7,15 +7,16 @@ const SecondaryButton = ({
   onClick,
   disabled = false,
   isLoading = false,
-  type="button",
+  type = "button",
 }: BaseButtonProps) => {
   return (
     <button
-    type={type}
-      className={ "p-1.5 min-w-[40px] font-medium  border-2 flex items-center justify-center "+
+      type={type}
+      className={
+        "p-1.5 min-w-[40px] font-medium border-2 flex items-center justify-center " +
         (disabled || isLoading
-          ? "border-primary-1/10 text-neutral-4 cursor-not-allowed "
-          : "border-primary-1 hover:bg-primary-1 hover:text-white ease-in duration-200 text-primary-1 cursor-pointer  ") +
+          ? "border-red-600/10 text-gray-500 cursor-not-allowed "
+          : "border-red-600 hover:bg-red-600 hover:text-white ease-in duration-200 text-red-600 cursor-pointer ") +
         "rounded-lg " +
         className
       }
@@ -25,7 +26,6 @@ const SecondaryButton = ({
       {isLoading ? (
         <div className="w-full flex justify-center items-center">
           <span className="loading loading-spinner loading-sm"></span>
-          {/* <span className="invisible absolute">{children}</span> */}
         </div>
       ) : (
         children
